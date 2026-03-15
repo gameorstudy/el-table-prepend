@@ -1,0 +1,43 @@
+{
+  "name": "el-table-prepend",
+  "version": "1.2.0",
+  "description": "Extend Element UI table with a prepend slot between header and body.",
+  "main": "lib/el-table-prepend.common.js",
+  "files": [
+    "lib",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "lib": "webpack --config webpack.config.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gameorstudy/el-table-prepend"
+  },
+  "keywords": [
+    "vue",
+    "element-ui",
+    "el-table",
+    "el-table-prepend"
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/gameorstudy/el-table-prepend/issues"
+  },
+  "unpkg": "lib/index.js",
+  "peerDependencies": {
+    "element-ui": "^2.15.14"
+  },
+  "devDependencies": {
+    "babel-loader": "^8.3.0",
+    "babel-plugin-syntax-jsx": "^6.18.0",
+    "babel-plugin-transform-vue-jsx": "^3.7.0",
+    "css-loader": "^2.1.0",
+    "element-ui": "^2.15.14",
+    "terser-webpack-plugin": "^4.2.3",
+    "vue-loader": "^15.10.0",
+    "vue-template-compiler": "^2.6.10",
+    "webpack": "^4.14.0",
+    "webpack-cli": "^3.0.8"
+  }
+}
