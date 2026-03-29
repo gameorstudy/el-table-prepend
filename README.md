@@ -28,6 +28,8 @@ import ElTablePrepend from 'el-table-prepend'
 
 Vue.use(ElementUI)
 Vue.component('ElTablePrepend', ElTablePrepend)
+// or
+// Vue.use(ElTablePrepend)
 ```
 
 #### Usage
